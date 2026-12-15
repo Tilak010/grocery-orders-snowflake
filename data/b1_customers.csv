@@ -1,0 +1,3 @@
+customer_id,customer_name,source_ts,revision
+C001, Mira ,2026-01-10 12:00:00,1
+C002,Dev,2026-01-10 12:00:00,1

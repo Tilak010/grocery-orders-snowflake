@@ -1,0 +1,3 @@
+order_id,customer_id,order_date,status,source_ts,revision
+O001,C001,2026-01-10,delivered,2026-01-10 12:00:00,1
+O002,C002,2026-01-10, pending ,2026-01-10 12:00:00,1

@@ -1,0 +1,3 @@
+line_id,order_id,product_id,quantity,unit_price,source_ts,revision
+L004,O003,P002,3,2.25,2026-01-11 10:00:00,1
+L004,O003,P002,3,2.25,2026-01-11 10:00:00,1
